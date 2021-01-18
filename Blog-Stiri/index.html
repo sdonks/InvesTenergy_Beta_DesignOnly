@@ -48,6 +48,7 @@
     <div class="container">
       <div class="row">
         <div class="col-md-6 col-sm-6 col-xs-12 col-lg-4">
+			<p id="date" style="color: aliceblue; align-content: center; font-size: 28px;"></p>
           <div class="header_top_left">
             <div class="news_twiks_items">
                 
@@ -821,6 +822,15 @@ function myFunction() {
    var element = document.body;
    element.classList.toggle("dark-mode");
 }
+</script>
+	
+<!-- Time Script -->
+<script>
+  n =  new Date();
+  y = n.getFullYear();
+  m = n.getMonth() + 1;
+  d = n.getDate();
+  document.getElementById("date").innerHTML = d + "." + m + "." + y;
 </script>
 	
 </body>
