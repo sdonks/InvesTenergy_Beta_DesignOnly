@@ -73,6 +73,347 @@ a:hover { color: #000 }
 2. Home CSS
 ============================*/
 
+/*************** Actual *****************/
+.main_nav_box ul li.nav_actual {
+  background: rgba(0, 0, 0, 0) url("icons/live/actual2.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_actual:hover {
+  background: #c66196 url("icons/live/actual2.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_actual {
+  background: rgba(0, 0, 0, 0) url("icons/live/actual2.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_actual a {
+  position: relative;
+}
+.main_nav_box ul li.nav_actual a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_actual:hover {
+  background: #8db600 url("icons/live/actual2.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Flux_Energetic *****************/
+.main_nav_box ul li.nav_flux {
+  background: rgba(0, 0, 0, 0) url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_flux:hover {
+  background: #c66196 url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_flux {
+  background: rgba(0, 0, 0, 0) url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_flux a {
+  position: relative;
+}
+.main_nav_box ul li.nav_flux a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_flux:hover {
+  background: #8db600 url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Business *****************/
+.main_nav_box ul li.nav_business {
+  background: rgba(0, 0, 0, 0) url("icons/live/business.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_business:hover {
+  background: #c66196 url("icons/live/business.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_business {
+  background: rgba(0, 0, 0, 0) url("icons/live/business.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_business a {
+  position: relative;
+}
+.main_nav_box ul li.nav_business a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_business:hover {
+  background: #8db600 url("icons/live/business.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** INTERVIU *****************/
+.main_nav_box ul li.nav_interviu {
+  background: rgba(0, 0, 0, 0) url("images/nav_news.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_interviu:hover {
+  background: #c66196 url("images/nav_news.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_interviu {
+  background: rgba(0, 0, 0, 0) url("images/nav_news.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_interviu a {
+  position: relative;
+}
+.main_nav_box ul li.nav_interviu a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_interviu:hover {
+  background: #8db600 url("images/nav_news.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Exclusiv *****************/
+.main_nav_box ul li.nav_exclusiv {
+  background: rgba(0, 0, 0, 0) url("icons/live/exclusiv.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_exclusiv:hover {
+  background: #c66196 url("icons/live/exclusiv.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_exclusiv {
+  background: rgba(0, 0, 0, 0) url("icons/live/exclusiv.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_exclusiv a {
+  position: relative;
+}
+.main_nav_box ul li.nav_exclusiv a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_exclusiv:hover {
+  background: #8db600 url("icons/live/exclusiv.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Energie *****************/
+.main_nav_box ul li.nav_energie {
+  background: rgba(0, 0, 0, 0) url("icons/live/energie.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_energie:hover {
+  background: #062A78 url("icons/live/energie.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_energie {
+  background: rgba(0, 0, 0, 0) url("icons/live/energie.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_energie a {
+  position: relative;
+}
+.main_nav_box ul li.nav_energie a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_energie:hover {
+  background: #8db600 url("icons/live/energie.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Regenerabile *****************/
+.main_nav_box ul li.nav_regenerabile {
+  background: rgba(0, 0, 0, 0) url("icons/live/regenerabile.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_regenerabile:hover {
+  background: #c66196 url("icons/live/regenerabile.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_regenerabile {
+  background: rgba(0, 0, 0, 0) url("icons/live/regenerabile.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_energie a {
+  position: relative;
+}
+.main_nav_box ul li.nav_regenerabile a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_regenerabile:hover {
+  background: #8db600 url("icons/live/regenerabile.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Petrol_Gaze *****************/
+.main_nav_box ul li.nav_petrolgaze {
+  background: rgba(0, 0, 0, 0) url("icons/live/petrolgaze.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_petrolgaze:hover {
+  background: #c66196 url("icons/live/petrolgaze.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_petrolgaze {
+  background: rgba(0, 0, 0, 0) url("icons/live/petrolgaze.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_petrolgaze a {
+  position: relative;
+}
+.main_nav_box ul li.nav_petrolgaze a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_petrolgaze:hover {
+  background: #8db600 url("icons/live/petrolgaze.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Minerit *****************/
+.main_nav_box ul li.nav_minerit {
+  background: rgba(0, 0, 0, 0) url("icons/live/minerit.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_minerit:hover {
+  background: #c66196 url("icons/live/minerit.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_minerit {
+  background: rgba(0, 0, 0, 0) url("icons/live/minerit.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_minerit a {
+  position: relative;
+}
+.main_nav_box ul li.nav_minerit a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_minerit:hover {
+  background: #8db600 url("icons/live/minerit.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Comunicarea_in_energie *****************/
+.main_nav_box ul li.nav_comunicare {
+  background: rgba(0, 0, 0, 0) url("images/nav_gadgets.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_comunicare:hover {
+  background: #c66196 url("images/nav_gadgets.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_comunicare {
+  background: rgba(0, 0, 0, 0) url("images/nav_gadgets.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_comunicare a {
+  position: relative;
+}
+.main_nav_box ul li.nav_comunicare a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_comunicare:hover {
+  background: #8db600 url("images/nav_gadgets.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
+/*************** Altele *****************/
+.main_nav_box ul li.nav_others {
+  background: rgba(0, 0, 0, 0) url("images/nav_features.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #c66196;
+}
+.main_nav_box ul li.nav_others:hover {
+  background: #c66196 url("images/nav_features.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+.main_nav_box ul li.nav_others {
+  background: rgba(0, 0, 0, 0) url("images/nav_features.png") no-repeat scroll 27px 25px;
+  border-top: 2px solid #062A78;
+}
+.main_nav_box ul li.nav_others a {
+  position: relative;
+}
+.main_nav_box ul li.nav_others a::after {
+  border-left: 1px solid #efefef;
+  content: "";
+  height: 54px;
+  left: -22px;
+  position: absolute;
+  top: 0;
+  width: 1px;
+}
+.main_nav_box ul li.nav_others:hover {
+  background: #8db600 url("images/nav_features.png") no-repeat scroll 27px 25px !important;
+  transition: all 0.1s ease 0s;
+}
+/***************************************/
+
 .bl_single_text h4, .br_single_text h4, .left_fashion.main_nav_box ul li a, .single_fs_news_left_text h4, .single_fs_news_right_text h4, .news_pagination ul.news_pagi li a, .purchase_sidebar_text h2, .purchase_sidebar_text p, .footer_bottom p {
 	font-family: 'Roboto', sans-serif;
 }
@@ -254,11 +595,11 @@ a:hover { color: #000 }
   color:#fff;
 }
 .main_nav_box ul li.nav_news:hover {
-  background: #c66196 url("images/nav_news_hr.png") no-repeat scroll 27px 25px !important;
+  background: #c66196 url("icons/live/actual2.png") no-repeat scroll 27px 25px !important;
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li.nav_fashion:hover {
-  background: #c66196 url("images/nav_fashion_hr.png") no-repeat scroll 27px 25px !important;
+  background: #c66196 url("icons/live/business.png") no-repeat scroll 27px 25px !important;
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li.nav_gadgets:hover {
@@ -266,7 +607,7 @@ a:hover { color: #000 }
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li.nav_lifestyle:hover {
-  background: #c66196 url("images/nav_lifestyle_hr.png") no-repeat scroll 27px 25px !important;
+  background: #c66196 url("icons/live/exclusiv.png") no-repeat scroll 27px 25px !important;
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li.nav_video:hover {
@@ -278,14 +619,14 @@ a:hover { color: #000 }
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li.nav_lifeguide:hover {
-  background: #c66196 url("images/nav_lifeguide_hr.png") no-repeat scroll 27px 25px !important;
+  background: #c66196 url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px !important;
   transition: all 0.1s ease 0s;
 }
 .main_nav_box ul li:hover a {
   border-right:1px solid #c66196;
 }
 .main_nav_box ul li.nav_news {
-  background: rgba(0, 0, 0, 0) url("images/nav_news.png") no-repeat scroll 27px 25px;
+  background: rgba(0, 0, 0, 0) url("icons/live/actual2.png") no-repeat scroll 27px 25px;
   border-top: 2px solid #c66196;
 }
 .main_nav_box ul li.nav_news a {
@@ -301,7 +642,7 @@ a:hover { color: #000 }
   width: 1px;
 }
 .main_nav_box ul li.nav_fashion {
-  background: rgba(0, 0, 0, 0) url("images/nav_fashion.png") no-repeat scroll 27px 25px;
+  background: rgba(0, 0, 0, 0) url("icons/live/business.png") no-repeat scroll 27px 25px;
   border-top:2px solid #B4BD00;
 }
 .main_nav_box ul li.nav_gadgets {
@@ -309,7 +650,7 @@ a:hover { color: #000 }
   border-top:2px solid #F4655F;
 }
 .main_nav_box ul li.nav_lifestyle {
-  background: rgba(0, 0, 0, 0) url("images/nav_lifestyle.png") no-repeat scroll 27px 25px;
+  background: rgba(0, 0, 0, 0) url("icons/live/exclusiv.png") no-repeat scroll 27px 25px;
   border-top:2px solid #56BAE7;
 }
 .main_nav_box ul li.nav_video {
@@ -321,7 +662,7 @@ a:hover { color: #000 }
   border-top:2px solid #5B4282;
 }
 .main_nav_box ul li.nav_lifeguide {
-  background: rgba(0, 0, 0, 0) url("images/nav_lifeguide.png") no-repeat scroll 27px 25px;
+  background: rgba(0, 0, 0, 0) url("icons/live/flux_energetic.png") no-repeat scroll 27px 25px;
   border-top:2px solid #35A3F0;
 }
 .main_nav_box ul li a {
@@ -347,13 +688,13 @@ text-decoration:none;
   width: 32%;
 }
 .left_fashion.main_nav_box ul li.nav_fashion:hover {
-  background: rgba(0, 0, 0, 0) url("images/music.png") no-repeat scroll 27px 25px !important;
+  background: rgba(0, 0, 0, 0) url("icons/live/business.png") no-repeat scroll 27px 25px !important;
 }
 .header_fasion .main_nav_box ul li.nav_gadgets:hover {
   background: rgba(0, 0, 0, 0) url("images/nav_gadgets_h.png") no-repeat scroll 27px 25px !important;
 }
 .left_fashion.main_nav_box ul li.nav_lifestyle:hover {
-  background: rgba(0, 0, 0, 0) url("images/life_icon_post.png") no-repeat scroll 27px 25px !important;
+  background: rgba(0, 0, 0, 0) url("icons/live/exclusiv.png") no-repeat scroll 27px 25px !important;
 }
 .single_mega.single_mega3 {
   float: left;
