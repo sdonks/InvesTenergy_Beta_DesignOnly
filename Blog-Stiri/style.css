@@ -36,6 +36,7 @@ body {font-family: Arial, Helvetica, sans-serif;}
   bottom: 23px;
   right: 28px;
   width: 100px;
+  z-index: 9;
 }
 
 /* The popup chat - hidden by default */
