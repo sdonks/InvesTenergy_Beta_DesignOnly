@@ -41,7 +41,25 @@
     <![endif]-->
 </head>
 <body>
+	
+<button class="open-button" onclick="openForm()">Updates</button>
 
+<div class="chat-popup" id="myForm">
+  <form action="/action_page.php" class="form-container">
+    <h1>Updates</h1>
+
+    <!--label for="msg"><b>Update 1</b></label-->
+    <!--textarea placeholder="Type message.." name="msg" required></textarea-->
+	<ul>
+		<li>New icons</li>
+		<li>Fixed menu colors</li>
+		<li>Fixed nav_# classes</li>
+	</ul>
+    <!--button type="submit" class="btn">Send</button-->
+    <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+  </form>
+</div>
+	
 <!-- ~~~=| Header START |=~~~ -->
 <header class="header_area">
   <div class="header_top">
@@ -821,6 +839,17 @@
 function myFunction() {
    var element = document.body;
    element.classList.toggle("dark-mode");
+}
+</script>
+	
+<!-- Chatbox Script -->
+<script>
+function openForm() {
+  document.getElementById("myForm").style.display = "block";
+}
+
+function closeForm() {
+  document.getElementById("myForm").style.display = "none";
 }
 </script>
 	
