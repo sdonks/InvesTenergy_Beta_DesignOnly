@@ -148,14 +148,14 @@ body {
     } 
 
 .button {
-  background-color: #212121; /* Black */
+  background-color: #668400; /* Black */
   border: none;
   color: white;
-  padding: 10px 10px;
+  /*padding: 2px 2px;*/
   text-align: center;
   text-decoration: none;
   display: inline-block;
-  font-size: 10px;
+  font-size: 50px;
   margin: 4px 2px;
   cursor: pointer;
 }
